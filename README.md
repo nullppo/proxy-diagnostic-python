@@ -4,5 +4,5 @@
 
 ## запуск
 
-pip install -r requirements.txt
-python diagnostic.py
+- pip install -r requirements.txt
+- python diagnostic.py
